@@ -1,0 +1,7 @@
+{
+  "name": "notes-cli",
+  "type": "module",
+  "scripts": {
+    "cli": "node --env-file=.env src/cli.js"
+  }
+}
